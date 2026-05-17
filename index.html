@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Start met Crypto bij Bitvavo - Ontvang Welkomstbonus</title>
+    <style>
+        /* Basis Instellingen */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #001233;
+            line-height: 1.6;
+        }
+
+        /* Navigatiebalk */
+        header {
+            background-color: #ffffff;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #0047ff;
+            text-decoration: none;
+        }
+
+        .nav-btn {
+            background-color: #0047ff;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+
+        .nav-btn:hover {
+            background-color: #0035bc;
+        }
+
+        /* Hero Sectie */
+        .hero {
+            background: linear-gradient(135deg, #001233 0%, #002266 100%);
+            color: white;
+            padding: 80px 5% 100px 5%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .hero h1 span {
+            color: #0047ff;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 35px;
+            color: #c4d1eb;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background-color: #0047ff;
+            color: white;
+            padding: 16px 36px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0, 71, 255, 0.4);
+            transition: transform 0.2s, background 0.3s;
+        }
+
+        .cta-btn:hover {
+            background-color: #0035bc;
+            transform: translateY(-2px);
+        }
+
+        .hero-subtext {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: #8da2cc;
+        }
+
+        /* Voordelen Sectie */
+        .benefits {
+            padding: 60px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            border: 1px solid #eef2f7;
+            text-align: center;
+        }
+
+        .card h3 {
+            margin: 15px 0 10px 0;
+            font-size: 1.3rem;
+        }
+
+        .card p {
+            color: #64748b;
+            font-size: 0.95rem;
+        }
+
+        /* Markten Tabel Sectie */
+        .markets-section {
+            background-color: #ffffff;
+            padding: 60px 5%;
+        }
+
+        .table-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            overflow-x: auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 18px 24px;
+            border-bottom: 1px solid #f0f4f8;
+        }
+
+        th {
+            background-color: #f8fafc;
+            color: #64748b;
+            font-weight: 600;
+        }
+
+        .coin-name {
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .coin-symbol {
+            color: #94a3b8;
+            font-weight: normal;
+        }
+
+        .trade-link {
+            color: #0047ff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .trade-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #001233;
+            color: #8da2cc;
+            text-align: center;
+            padding: 40px 5%;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* Mobielvriendelijk maken */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .hero p { font-size: 1rem; }
+            th, td { padding: 12px 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigatiebalk -->
+    <header>
+        <a href="https://bitvavo.com/invite?a=0B4300A37B" class="logo" target="_blank">bitvavo</a>
+        <a href="https://bitvavo.com/invite?a=0B4300A37B" class="nav-btn" target="_blank">Aanmelden</a>
+    </header>
+
+    <!-- Hero Welkomstsectie -->
+    <section class="hero">
+        <h1>Handel in Crypto op het <span>grootste platform</span> van Nederland</h1>
+        <p>Koop, verkoop en bewaar meer dan 400 digitale valuta's met extreem lage transactiekosten (0.00% - 0.25%). Registreer vandaag via deze pagina en profiteer direct van de actuele voordelen.</p>
+        <a href="https://bitvavo.com/invite?a=0B4300A37B" class="cta-btn" target="_blank">Claim Jouw Bitvavo Account</a>
+        <p class="hero-subtext">✓ Direct veilig inloggen met iDEAL & Bancontact</p>
+    </section>
+
+    <!-- Voordelen -->
+    <section class="benefits">
+        <h2 class="section-title">Waarom kiezen voor Bitvavo?</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>⚡ Goedkoop & Transparant</h3>
+                <p>De laagste handelskosten van Nederland tussen de 0.00% en 0.25%. Ideaal voor beginners én professionals.</p>
+            </div>
+            <div class="card">
+                <h3>🔒 Veilig & Gereguleerd</h3>
+                <p>Gevestigd in Amsterdam en volledig gelicentieerd onder de Europese MiCA-regelgeving. Je tegoeden zijn veilig.</p>
+            </div>
+            <div class="card">
+                <h3>💰 iDEAL & Staking</h3>
+                <p>Stort direct gratis euro's met iDEAL. Ontvang daarnaast tot wel 15% automatische rente (staking) op je cryptomunten.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Populaire Markten Tabel -->
+    <section class="markets-section">
+        <h2 class="section-title">Populaire Crypto Markten</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Markt</th>
+                        <th>Kosten</th>
+                        <th>Actie</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="coin-name">Bitcoin <span class="coin-symbol">BTC</span></td>
+                        <td>0.00% - 0.25%</td>
+                        <td><a href="https://bitvavo.com/invite?a=0B4300A37B" class="trade-link" target="_blank">Handel Nu →</a></td>
+                    </tr>
+                    <tr>
+                        <td class="coin-name">Ethereum <span class="coin-symbol">ETH</span></td>
+                        <td>0.00% - 0.25%</td>
+                        <td><a href="https://bitvavo.com/invite?a=0B4300A37B" class="trade-link" target="_blank">Handel Nu →</a></td>
+                    </tr>
+                    <tr>
+                        <td class="coin-name">Solana <span class="coin-symbol">SOL</span></td>
+                        <td>0.00% - 0.25%</td>
+                        <td><a href="https://bitvavo.com/invite?a=0B4300A37B" class="trade-link" target="_blank">Handel Nu →</a></td>
+                    </tr>
+                    <tr>
+                        <td class="coin-name">Ripple <span class="coin-symbol">XRP</span></td>
+                        <td>0.00% - 0.25%</td>
+                        <td><a href="https://bitvavo.com/invite?a=0B4300A37B" class="trade-link" target="_blank">Handel Nu →</a></td>
+                    </tr>
+                    <tr>
+                        <td class="coin-name">Cardano <span class="coin-symbol">ADA</span></td>
+                        <td>0.00% - 0.25%</td>
+                        <td><a href="https://bitvavo.com/invite?a=0B4300A37B" class="trade-link" target="_blank">Handel Nu →</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Voettekst -->
+    <footer>
+        <p>&copy; 2026 Crypto Info Hub. Alle acties en registraties verlopen direct via de officiële website van <a href="https://bitvavo.com/invite?a=0B4300A37B" target="_blank"><strong>Bitvavo.com</strong></a>.</p>
+    </footer>
+
+</body>
+</html>
